@@ -1,8 +1,8 @@
-# Welcome to the transaction wiki!
+## Install [Pusher Gem](https://github.com/pusher/pusher-http-ruby)
 
+`gem install pusher`
 
-* Pusher initialization via initializer in Rails app
-
+## Pusher initialization via initializer in Rails app
 ```ruby
   # config/transaction.rb
   require 'pusher'
@@ -20,7 +20,7 @@
   end
 ```
 
-* Pusher initialization directly
+## Pusher initialization directly
 ```ruby
   # config/transaction.rb
   require 'pusher'
